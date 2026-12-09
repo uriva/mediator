@@ -4,7 +4,7 @@
     "npm:@base-ui/react@^1.8.0": "1.8.0_@types+react@19.3.3_react@19.2.8_react-dom@19.2.8",
     "npm:@instantdb/admin@^1.0.67": "1.0.67",
     "npm:@instantdb/react@^1.0.67": "1.0.67_react@19.2.8",
-    "npm:@jsr/alice-and-bot__core@^1.0.82": "1.0.82",
+    "npm:@jsr/alice-and-bot__core@^1.0.110": "1.0.110",
     "npm:@jsr/prompt2bot__client@~0.2.2": "0.2.2",
     "npm:@tailwindcss/postcss@4": "4.3.3",
     "npm:@types/canvas-confetti@^1.9.0": "1.9.0",
@@ -717,8 +717,8 @@
         "@jridgewell/sourcemap-codec"
       ]
     },
-    "@jsr/alice-and-bot__core@1.0.82": {
-      "integrity": "sha512-gUeSTG/LtV72zZsjCjhY9qf9sBnVBEBbLtlYjkVmb2OWgjD1O5VxUFT6FD0Ivc4pEF4/Nn6Vhc6G++rx54cmSQ==",
+    "@jsr/alice-and-bot__core@1.0.110": {
+      "integrity": "sha512-a0FzhtRzhylRjP8rjWuW5Si2Un2hPebluP+BIWHAjcSZ1wNSfogWsEighJ8T32a1JAVTjmdft9JCRK8KolICXQ==",
       "dependencies": [
         "@instantdb/admin@1.0.65",
         "@instantdb/core@1.0.65",
@@ -727,6 +727,7 @@
         "@jsr/uri__silly-nlp",
         "@jsr/uri__typed-api@0.0.10",
         "@lit/react",
+        "@noble/post-quantum@0.5.4",
         "@types/react",
         "emoji-picker-element",
         "highlight.js",
@@ -737,7 +738,7 @@
         "safe-stable-stringify",
         "zod"
       ],
-      "tarball": "https://npm.jsr.io/~/11/@jsr/alice-and-bot__core/1.0.82.tgz"
+      "tarball": "https://npm.jsr.io/~/11/@jsr/alice-and-bot__core/1.0.110.tgz"
     },
     "@jsr/noble__hashes@2.0.0": {
       "integrity": "sha512-2Q+5bMd7rnRVMQVexpu6r5nhb+eh1WYxNj5wDxrdGebXA4NvmJ64qI5dkDDCehdcSgCvlGsX/D/pn9hcm146bA==",
@@ -763,20 +764,23 @@
       ],
       "tarball": "https://npm.jsr.io/~/11/@jsr/uri__gamla/0.0.14.tgz"
     },
-    "@jsr/uri__safescript@0.1.56": {
-      "integrity": "sha512-V6XL1Pcx4w3CreRBVWsOh68DmoGJHy3LUw46rXwlnWSdVTVzBfFJisJKQ2XqUAgJad3/xyuK0FHBmoSVMIaWxA==",
+    "@jsr/uri__safescript@0.1.57": {
+      "integrity": "sha512-ryS3It2IX5PDgaBFnDlEefYp9ixpeKvmGoj/Et8Pnt3VZ1nsgv3U6xuoiGy0A0iDinXB9UesnfxwZpa3WZ7n9w==",
       "dependencies": [
+        "@noble/curves@2.5.0",
+        "@noble/hashes@2.5.0",
+        "@noble/post-quantum@0.7.1",
         "zod"
       ],
-      "tarball": "https://npm.jsr.io/~/11/@jsr/uri__safescript/0.1.56.tgz"
+      "tarball": "https://npm.jsr.io/~/11/@jsr/uri__safescript/0.1.57.tgz"
     },
-    "@jsr/uri__silly-nlp@0.2.15": {
-      "integrity": "sha512-TtpLds2aJsJQEoVC7vE9y6Yqx/yX8DsFam7x/z/zvQEQ3JGrSgsDh20JvL8eFttr1C1ZpjCUnSHMCV3yjm6BOg==",
+    "@jsr/uri__silly-nlp@0.2.16": {
+      "integrity": "sha512-m5lP5liYPnyqs8hely4Vqg8c/mCwilV4r1saeHO+7rxy9ZS5aESW1TREEtm+7VFqaEMOfJiQuo6SR7d+u9mEkw==",
       "dependencies": [
         "gamla",
         "levenshtein-search"
       ],
-      "tarball": "https://npm.jsr.io/~/11/@jsr/uri__silly-nlp/0.2.15.tgz"
+      "tarball": "https://npm.jsr.io/~/11/@jsr/uri__silly-nlp/0.2.16.tgz"
     },
     "@jsr/uri__typed-api@0.0.10": {
       "integrity": "sha512-n8JLS0Evh+unWXUqtGoKyj46LziMW31/Zc9W5vrXfrp9AOPn3zhmIUZM7RzqTLs8l0aejMEq4a557or70YgVcw==",
@@ -886,6 +890,51 @@
       "integrity": "sha512-/YXjI1e5OXcZ7YpxRwgP/1jAV/SBKTzeVKqN2mk7mLpcICsyn3Gl5+dIfDTJp70M0ccMhyMMRso4v6mPDCGepg==",
       "os": ["win32"],
       "cpu": ["x64"]
+    },
+    "@noble/ciphers@2.4.0": {
+      "integrity": "sha512-AnjFn0Jv92laAkvMrghlFZq4qQCIN/4DxFV/eooqtC2YTjB7kBeLMS2T9KJX4Dn+ZVXLOwK0lSgqDtx9gvxtiw=="
+    },
+    "@noble/curves@2.0.1": {
+      "integrity": "sha512-vs1Az2OOTBiP4q0pwjW5aF0xp9n4MxVrmkFBxc6EKZc6ddYx5gaZiAsZoq0uRRXWbi3AT/sBqn05eRPtn1JCPw==",
+      "dependencies": [
+        "@noble/hashes@2.0.1"
+      ]
+    },
+    "@noble/curves@2.4.0": {
+      "integrity": "sha512-P4/62zrgfH33CneE3Dn4WhJVA22YUU0eR51wKIan4NVRvwsA0YnPTwWGpNbpuacSujmSFLvyzpyuR30+fbq2Ew==",
+      "dependencies": [
+        "@noble/hashes@2.4.0"
+      ]
+    },
+    "@noble/curves@2.5.0": {
+      "integrity": "sha512-5PmvPl+TYtKIANX9oGbLxmwjRI2LDwO4jtu5KdHZxm+jVKpRcs8BGlBj3kZjIPkYnVMyEzEzdSXHtsuhcMuidQ==",
+      "dependencies": [
+        "@noble/hashes@2.5.0"
+      ]
+    },
+    "@noble/hashes@2.0.1": {
+      "integrity": "sha512-XlOlEbQcE9fmuXxrVTXCTlG2nlRXa9Rj3rr5Ue/+tX+nmkgbX720YHh0VR3hBF9xDvwnb8D2shVGOwNx+ulArw=="
+    },
+    "@noble/hashes@2.4.0": {
+      "integrity": "sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA=="
+    },
+    "@noble/hashes@2.5.0": {
+      "integrity": "sha512-SJV8dKyHXdSX3YveupF9LGoP5fzCZVsB0uC9m30zc0b3/K6yElQq4VKAaCnw06yr2/sznoE7FrBBFRVtiUi7nA=="
+    },
+    "@noble/post-quantum@0.5.4": {
+      "integrity": "sha512-leww0zzIirrvwaYMPI9fj6aRIlA/c6Y0/lifQQ1YOOyHEr0MNH3yYpjXeiVG+tWdPps4XxGclFWX2INPO3Yo5w==",
+      "dependencies": [
+        "@noble/curves@2.0.1",
+        "@noble/hashes@2.0.1"
+      ]
+    },
+    "@noble/post-quantum@0.7.1": {
+      "integrity": "sha512-+P9981IiAnVh+rmcubozzVwrEy3XsN/tMhTnvsjV9VDaYpOnNCqWqKo2FLWxbu92YHfjGIlE5XnW175UK+ln+Q==",
+      "dependencies": [
+        "@noble/ciphers",
+        "@noble/curves@2.4.0",
+        "@noble/hashes@2.4.0"
+      ]
     },
     "@nodelib/fs.scandir@2.1.5": {
       "integrity": "sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g==",
@@ -4513,7 +4562,7 @@
         "npm:@base-ui/react@^1.8.0",
         "npm:@instantdb/admin@^1.0.67",
         "npm:@instantdb/react@^1.0.67",
-        "npm:@jsr/alice-and-bot__core@^1.0.82",
+        "npm:@jsr/alice-and-bot__core@^1.0.110",
         "npm:@jsr/prompt2bot__client@~0.2.2",
         "npm:@tailwindcss/postcss@4",
         "npm:@types/canvas-confetti@^1.9.0",

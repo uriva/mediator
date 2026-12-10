@@ -14,6 +14,7 @@ const rules = {
       email: "auth.id == data.id",
       aliceAndBotPrivateSignKey: "auth.id == data.id",
       aliceAndBotPrivateEncryptKey: "auth.id == data.id",
+      aliceAndBotPrivatePqEncryptKey: "auth.id == data.id",
     },
   },
   disputes: {

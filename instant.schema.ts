@@ -9,6 +9,7 @@ const _schema = i.schema({
       aliceAndBotPublicSignKey: i.string().indexed().optional(),
       aliceAndBotPrivateSignKey: i.string().optional(),
       aliceAndBotPrivateEncryptKey: i.string().optional(),
+      aliceAndBotPrivatePqEncryptKey: i.string().optional(),
       createdAt: i.number().indexed().optional(),
       lastSeen: i.number().optional(),
     }),
